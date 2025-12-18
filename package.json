@@ -1,0 +1,19 @@
+{
+  "name": "movie-lookup",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint --ext .js,.vue,.ts,.tsx --ignore-path .gitignore ."
+  },
+  "dependencies": {
+    "nuxt": "^4.2.2",
+    "ufo": "^1.6.1",
+    "vue": "^3.5.25",
+    "vue-router": "^4.6.4"
+  }
+}
